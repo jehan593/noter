@@ -39,5 +39,4 @@ The app requests no permissions and makes no network calls. Everything stays on 
 
 ## License
 
-All rights reserved — the app code is not licensed for reuse. The bundled Martian Mono Nerd Font
-is covered by its own [SIL Open Font License 1.1](app/licenses/LICENSE.txt).
+MIT. See [LICENSE](LICENSE). The bundled Martian Mono Nerd Font is covered by its own [SIL Open Font License 1.1](app/licenses/LICENSE.txt).
